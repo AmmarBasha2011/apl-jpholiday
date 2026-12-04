@@ -1,0 +1,20 @@
+{
+  "name": "jpholiday",
+  "package": "jpholiday",
+  "version": "1.0.0",
+  "title": "مكتبة jpholiday — مكتبة jpholiday للغة APL للغة APL",
+  "description": "مكتبة jpholiday للغة APL. كلمات عربية للغة APL تلف حزمة jpholiday.",
+  "entry": "jpholiday_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jpholiday"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jpholiday"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jpholiday"
+}
