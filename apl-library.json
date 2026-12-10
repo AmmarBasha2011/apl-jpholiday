@@ -3,7 +3,7 @@
  "package": "jpholiday",
  "version": "1.0.0",
  "title": "مكتبة jpholiday للغة APL",
- "description": "مكتبة jpholiday للغة APL. كلمات عربية للغة APL تلف حزمة jpholiday.",
+ "description": "حساب العطلات الرسمية اليابانية بأسماء عربية: الاعتدالان والانقلابان ومعالجة الأخطاء.",
  "entry": "jpholiday_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
